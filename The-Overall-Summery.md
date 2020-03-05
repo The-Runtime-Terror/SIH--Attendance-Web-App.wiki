@@ -33,7 +33,7 @@ _Firebase_
 
 **Phase 1** - Developing Home page, User and Admin First Time Sign in and Existing User and Admin Log in pages, page shown after admin sign in/ log in. 
 
-**Phase 2** - Fixing all Phase 1 Bugs and flaws, Linking all the pages with each other, Creating User page ( which will be shown After logging in), Forgot Password page for Admin Profile, Attendance maintenance page for Admin profile, Location changing page for Admin Profile. 
+**Phase 2** - Fixing all Phase 1 Bugs and flaws, Linking all the pages with each other, Creating User page ( which will be shown After logging in),Forgot Password page for Admin Profile, Attendance maintenance page for Admin profile, Location changing page for Admin Profile, Forget password page (if admin forgets password)
 
 **Phase 3** - Fixing all Phase 2 Bugs and Flaws, linking all Phase 1 and Phase 2 pages, Final Testing, Supporting the whole project with a back end(firebase).
 
