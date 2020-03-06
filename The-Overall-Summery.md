@@ -38,15 +38,13 @@ _Firebase_
 **Phase 3** - Fixing all Phase 2 Bugs and Flaws, linking all Phase 1 and Phase 2 pages, Final Testing, Supporting the whole project with a back end(firebase).
 
 ## **Contributors and their Contributions**
-
+**PHASE 1**
 
 1. Home Page by **Sayan Bandyopadhyay**
 
 2. Admin and User Existing log in page - **Rittick agarwal**
 
-3. Admin First Time sign in page -
-
-            Page Formatted and structured by **Shilpa Chowdhury** & Whole Page developed by **Sayan Bandyopadhyay**
+3. Admin First Time sign in page - **Sayan Bandyopadhyay**            
 
 4. User First time log in page - **Zubair MD. Kabir**
 
